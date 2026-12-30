@@ -16,9 +16,9 @@
 ---
 
 
-## 🫧 A little magic about me
+## 🫧 A little about me
 
-*✧ Somewhere between science and magic ✧*
+
 
 <img align="right" width="220" src="glinda.gif" />
 
@@ -26,19 +26,19 @@ Hi! I'm **Santiago**, a Physical Engineer and Computer Scientist from Universida
 
 I turn complex problems into meaningful discoveries through mathematics, data and artificial intelligence.
 
-🪄 **My kind of magic:**  
-Machine Learning, Generative AI & predictive modeling.
+**Interests:**  
+Machine Learning, Data Analytics, Computer Science & predictive modeling.
 
-🔮 **My professional journey:**  
+**My professional journey:**  
 Data analytics, visualization and automation at Enel Colombia.
 
-🌱 **Currently exploring:**  
+**Currently exploring:**  
 Intelligent systems, LLM applications and advanced data analytics.
 
-💌 **My next chapter:**  
+**My next chapter:**  
 Open to opportunities in Data Science, ML and AI Engineering.
 
-🌷 **Beyond the code:**  
+**Beyond the code:**  
 Wicked, Ariana Grande & League of Legends.
 
 <br clear="both">
