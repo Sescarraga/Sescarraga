@@ -22,21 +22,13 @@
 
 <img align="right" width="220" src="glinda.gif" />
 
-Hi! I'm **Santiago**, a Physical Engineer and Computer Scientist from Universidad Nacional de Colombia.
+I'm Santiago, a Physical Engineer and Computer Scientist from Universidad Nacional de Colombia, with experience in data analytics and electricity consumption monitoring at Enel Colombia.
 
-I turn complex problems into meaningful discoveries through mathematics, data and artificial intelligence.
+My work focuses on predictive modeling, time series analysis and data visualization, with a particular focus in the energy sector.
 
-**Interests:**  
-Machine Learning, Data Analytics, Computer Science & predictive modeling.
+I've also worked on electricity procurement forecasting and computational physics research presented at the Colombian National Physics Congress.
 
-**My professional journey:**  
-Data analytics, visualization and automation at Enel Colombia.
-
-**Currently exploring:**  
-Intelligent systems, LLM applications and advanced data analytics.
-
-**My next chapter:**  
-Open to opportunities in Data Science, ML and AI Engineering.
+Currently looking for opportunities in Data Analytics and Data Science.
 
 **Beyond the code:**  
 Wicked, Ariana Grande & League of Legends.
